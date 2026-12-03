@@ -1,1 +1,53 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindSchool | Achados e Perdidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>FindSchool</h1>
+            <p>Sistema de Achados e Perdidos Escolar</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Encontre seu objeto perdido</h2>
+            <p>Consulte os objetos encontrados na escola ou cadastre um novo objeto.</p>
+        </section>
+
+        <section class="form-section">
+            <h2>Cadastrar objeto encontrado</h2>
+
+            <form id="itemForm">
+                <input type="text" id="name" placeholder="Nome do objeto" required>
+                <input type="text" id="description" placeholder="Descrição do objeto" required>
+                <input type="text" id="location" placeholder="Local onde foi encontrado" required>
+
+                <button type="submit">Cadastrar objeto</button>
+            </form>
+        </section>
+
+        <section class="items-section">
+            <h2>Objetos cadastrados</h2>
+
+            <input type="text" id="search" placeholder="Pesquisar objeto...">
+
+            <div id="itemList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>FindSchool © 2026 - Projeto Técnico em Desenvolvimento de Sistemas</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
